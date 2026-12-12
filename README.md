@@ -2,6 +2,8 @@
 
 Example QiFeng-NRT wind fields and scripts for reading, exporting and plotting them.
 
+Browse tropical cyclone wind reconstructions and forecasts at [QiFeng Weather](https://qifengweather.com/). NetCDF downloads for recent cycles will be available on the site soon.
+
 ## Examples
 
 | File in `examples/` | Analysis time (UTC) | Levels | Paper panels |

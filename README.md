@@ -1,3 +1,10 @@
+<a href="https://qifengweather.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/QFLogo-dark.png">
+    <img src="assets/QFLogo.png" alt="QiFeng Weather" width="225">
+  </picture>
+</a>
+
 # Near real time reconstruction of multilevel tropical cyclone wind fields at hurricane resolving scales
 
 Example QiFeng-NRT wind fields and scripts for reading, exporting and plotting them.

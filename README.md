@@ -19,6 +19,8 @@ Browse tropical cyclone wind reconstructions and forecasts at [QiFeng Weather](h
 | `dora_20230802T1200Z.nc` | 2 August 2023, 12:00 | 10 m, 850, 700, 500 and 200 hPa | Figure 3e and Supplementary Figure S3b,e,h,k,n |
 | `dora_20230806T0600Z.nc` | 6 August 2023, 06:00 | 10 m | Figure 3h |
 
+[Compare the Bret and Dora reconstructions from Figure 3](https://qifengweather.com/research/#qifeng-nrt) on QiFeng Weather.
+
 Each file contains the plotted QiFeng-NRT wind-speed values on a 256 × 256 grid with nominal 3 km spacing. `wind_speed(level, y, x)` is in m/s. `latitude` and `longitude` give cell midpoints in degrees north/east; their bounds preserve the original plotting mesh. `time` is the analysis time in UTC. File attributes identify the storm, paper panels and source archive.
 
 The examples are available in the paper's [figure source data](https://doi.org/10.5281/zenodo.23360500).

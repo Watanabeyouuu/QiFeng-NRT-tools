@@ -7,7 +7,7 @@
 
 # Near real time reconstruction of multilevel tropical cyclone wind fields at hurricane resolving scales
 
-[Xinhai Han（韩心海）](https://qifengweather.com/xinhai-han) · [Publications / 论文](https://qifengweather.com/xinhai-han#papers) · [QiFeng / 栖风](https://qifengweather.com/research/) · [ORCID](https://orcid.org/0000-0002-8943-3149)
+[Xinhai Han（韩心海）](https://qifengweather.com/xinhai-han) · [Publications / 论文](https://qifengweather.com/xinhai-han#papers) · [BibTeX](https://qifengweather.com/xinhai-han/publications.bib) · [QiFeng / 栖风](https://qifengweather.com/research/) · [ORCID](https://orcid.org/0000-0002-8943-3149)
 
 Example QiFeng-NRT wind fields and scripts for reading, exporting and plotting them.
 
